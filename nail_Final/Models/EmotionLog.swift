@@ -1,6 +1,6 @@
 //
 //  EmotionLog.swift
-//  Nail2
+//  nail_Final
 //
 //  Created by user29 on 2025/8/1.
 
@@ -8,7 +8,14 @@
 import Foundation
 
 struct EmotionLog: Identifiable {
-    let id = UUID()
+    let id: UUID
     let date: Date
     let action: String  // "釘子" or "拔釘子"
+    
+    // 修正：移除原本的 let id = UUID()，改用初始化器
+    init(id: UUID = UUID(), date: Date, action: String) {
+        self.id = id
+        self.date = date
+        self.action = action
+    }
 }

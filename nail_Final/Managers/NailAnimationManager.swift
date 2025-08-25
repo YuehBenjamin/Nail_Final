@@ -1,6 +1,6 @@
 //
 //  NailAnimationManager.swift
-//  Nail2
+//  nail_Final
 //
 //  Created by user29 on 2025/8/1.
 
